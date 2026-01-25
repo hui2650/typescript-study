@@ -1,2 +1,4 @@
 console.log('Hello TypeScript');
-var a = 1;
+const a = 1;
+export {};
+//# sourceMappingURL=index.js.map
